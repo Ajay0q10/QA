@@ -1,0 +1,29 @@
+body {
+  font-family: Arial;
+  text-align: center;
+  background-color: #f0f0f0;
+  padding: 30px;
+}
+
+#questions {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+#answer button {
+  display: block;
+  margin: 10px auto;
+  padding: 10px 20px;
+  width: 200px;
+  background-color: #3498db;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#nextbtn {
+  display: none;
+  margin-top: 20px;
+  padding: 10px 20px;
+}
